@@ -3,3 +3,6 @@
 ################################################################################
 
 /.vs
+/Source/Client/__pycache__
+/Source/GUI/__pycache__
+/Source/Networking/__pycache__
